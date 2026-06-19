@@ -519,6 +519,47 @@ and output a warning otherwise: Not within the Gregorian calendar period.
     # steps += 1
 # 
 # print("Total steps:", steps)
+# number=[10,2,3,4,5]
+# print(number)
+# print(type(number))
+# 
+# 
+# print(number[0])
+# print(number[1])
+# print(number[2])
+# print(number[3])
+# print(number[4])
+# print(number[5])
+
+
+# number=[10,2,3,4,5]
+# print("original list contents:", number)
+# number[0]=111
+# print("original list contents:", number)
+# number[0]=number[4]
+# print("original list contents:", number)
+# 
+# print(len(number))
+# del number[1]
+# print(number)
+# print(len(number))
+# number=[10,2,"" ,3,4,5]
+# print(number[-1])
+# print(number[-2])
+# print(number[-4])
+# number[0]=""
+# print(number)
+# 
+number=[1,2,3,4,5]
+print(len(number))
+del number[len(number)-1]
+print(number)
+n=int(input("enter a number:"))
+middle=len(number)//2
+number[middle]=n
+print(number)
+
+
 
 
 
