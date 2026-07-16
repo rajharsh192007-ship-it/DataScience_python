@@ -1032,12 +1032,21 @@
 # print(twos )
 # odd=[i for i in square if i%2!=0]
 # print(odd)
-board=[]
-for i in range(8):
-    row=["EMPTY" for i in range(8)]
-    board.append(row)
-print(board)
+# board=[]
+# for i in range(9):
+    # row=["EMPTY" for i in range(9)]
+    # board.append(row)
+# print(board)
 
+
+# bo=[]
+# for i in range(10):
+    # row=["EMPTY" for i in range(10)]
+    # bo.append(row)
+# print(bo)
+
+print("chrckout new")
+ 
 
 
 
