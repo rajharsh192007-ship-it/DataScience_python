@@ -955,7 +955,7 @@
 # print(lst)
 # 
 
-list=[10,20,30,40,50,60,70,80,90,100]
+# list=[10,20,30,40,50,60,70,80,90,100]
 
 # s=0
 # for i in list:
@@ -986,10 +986,67 @@ list=[10,20,30,40,50,60,70,80,90,100]
 # print("a=",a)
 # print("b=",b)
 
-list[0],list[9]=list[9],list[0]
-print(list)
+# list[0],list[9]=list[9],list[0]
+# print(list)
 
 
+# list=   [1,2,3,4,5]  #[8,10,6,2,4]
+# print(list)
+# c=0
+# swapped=False
+# for index in range(len(list)-1):
+    # for index_inner in range(len(list)-index -1):
+        # if list[index_inner]>list[index_inner + 1]:
+            # list[index_inner],list[index_inner + 1]=list[index_inner + 1],list[index_inner]
+            # swapped=True
+        # c+=1
+    # if not swapped:
+
+        # break        
+# print(list)
+# print(c)
+
+# list=   [1,2,3,4,5]
+# list.sort()
+# print(list)
+# list.reverse()
+# print(list)
+# list=["A","D","C","F"]
+# list.sort()
+# print(list)
+# print( 6 in list)
+# print( 6  not in list)
+# print( 5 in list)
+# list.max()
+# print(max(list))
+# row =[]
+# for i in range(8):
+    # row.append("WHITE_PAWN")
+# print(row)
+
+# row=["white_pawn" for i in range(8)]
+# print(row)
+# square=[x**2 for x in range(10)]
+# print(square)
+# twos=[ 2**i for i in range(10)]
+# print(twos )
+# odd=[i for i in square if i%2!=0]
+# print(odd)
+# board=[]
+# for i in range(9):
+    # row=["EMPTY" for i in range(9)]
+    # board.append(row)
+# print(board)
+
+
+# bo=[]
+# for i in range(10):
+    # row=["EMPTY" for i in range(10)]
+    # bo.append(row)
+# print(bo)
+
+print("chrckout new")
+ 
 
 
 
